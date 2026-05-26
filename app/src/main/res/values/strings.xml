@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TorchForce</string>
+    <string name="xposed_description">Keeps the flashlight on at low battery by spoofing battery level and bypassing OEM torch restrictions.</string>
+
+    <string name="settings_title">TorchForce</string>
+    <string name="pref_enabled">Enable module</string>
+    <string name="pref_enabled_summary">Master switch for all hooks</string>
+    <string name="pref_fake_level">Fake battery level (%)</string>
+    <string name="pref_fake_level_summary">Reported while torch is on (25–100). Default 30.</string>
+    <string name="pref_bypass_direct">Direct bypass hooks</string>
+    <string name="pref_bypass_direct_summary">Force isLowBattery() false and relax CameraFlashlight checks</string>
+    <string name="pref_debug_log">Debug logging</string>
+    <string name="pref_debug_log_summary">Log hook activity to Xposed logcat tag TorchForce</string>
+    <string name="scope_hint">Enable scope for System Framework (android) and System UI in LSPosed, then reboot.</string>
+    <string name="symphony_hint">Symphony Z60 Plus (Android 12): enable module in LSPosed, scope android + com.android.systemui, reboot.</string>
+    <string name="fake_level_value">%1$d%%</string>
+    <string name="warning_title">Safety notice</string>
+    <string name="warning_body">Using the torch on a very low battery can cause sudden shutdown, battery damage, or overheating. Use at your own risk.</string>
+</resources>

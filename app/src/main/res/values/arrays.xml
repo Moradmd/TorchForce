@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        LSPosed recommended scope.
+        - android: system_server (BatteryManager, CameraManagerService, PowerManagerService)
+        - com.android.systemui: QS flashlight tile / FlashlightController
+        - Optional OEM SystemUI forks may need manual scope entry in LSPosed manager.
+    -->
+    <string-array name="xposed_scope">
+        <item>android</item>
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>
